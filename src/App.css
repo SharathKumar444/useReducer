@@ -1,0 +1,63 @@
+body{
+  font-family: Arial;
+  background:#f4f6f9;
+  background-color: aqua;
+}
+
+.app{
+  text-align:center;
+}
+
+.form-container{
+  width:420px;
+  margin:auto;
+  background:white;
+  padding:25px;
+  border-radius:10px;
+  box-shadow:0 0 10px rgba(0,0,0,0.1);
+  background-color: antiquewhite;
+}
+
+form{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+ 
+}
+
+.input-group{
+  display:flex;
+  flex-direction:column;
+  text-align:left;
+}
+
+input,select{
+  padding:8px;
+  border-radius:5px;
+  border:1px solid #ccc;
+}
+
+button{
+  padding:10px;
+  background:#007bff;
+  color:white;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+button:hover{
+  background:#0056b3;
+}
+
+.error{
+  color:red;
+  font-size:12px;
+}
+
+.result{
+  margin-top:20px;
+  background:#eef2ff;
+  padding:10px;
+  border-radius:5px;
+}
